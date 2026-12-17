@@ -25,18 +25,6 @@ LegalEase reads them for you. Using the Groq AI API, it analyses every clause, f
 
 ---
 
-## How to run it locally
-
-1. Clone this repo: git clone https://github.com/YOUR_USERNAME/legalease.git
-
-2. Get a free Groq API key at [console.groq.com](https://console.groq.com) — no card needed
-
-3. Open `index.html` and replace `YOUR_GROQ_API_KEY_HERE` with your key
-
-4. Open `index.html` in your browser — done
-
----
-
 ## Tech stack
 - HTML, CSS, JavaScript — no frameworks, no build tools
 - [Groq API](https://console.groq.com) — free AI analysis powered by Llama 3
@@ -45,16 +33,6 @@ LegalEase reads them for you. Using the Groq AI API, it analyses every clause, f
 
 ---
 
-## Folder structure
-legalease/
-├── assets/        # SVG icons and images
-├── js/            # JavaScript files
-├── styles/        # CSS files
-├── index.html     # Main page
-├── README.md
-└── .gitignore
-
----
 
 ## Roadmap
 - [ ] PDF upload support
@@ -75,4 +53,4 @@ MIT
 
 ---
 
-*Built by Jonas Mukendenge · Zambia*
+*Built by Jonas Mukendenge*
